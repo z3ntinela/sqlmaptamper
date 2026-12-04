@@ -1,6 +1,6 @@
 #!/Library/Frameworks/Python.framework/Versions/3.6/bin/python3
 """
-Quipux EPN tamper sqlmap
+Tamper sqlmap
 """
 import subprocess
 import urllib.parse
@@ -14,7 +14,7 @@ def dependencies():
 
 def tamper(payload, **kwargs):
     """
-    Encodes payloads using quipux EPN self encoding
+    Encodes payloads using self encoding
     """
     retVal = payload
 
