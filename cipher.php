@@ -2,7 +2,7 @@
 function encrypt_test($data_val)
 {
    $data = $data_val;
-   $key="sdfsdfsdfsdfsdfsd";
+   $key="saaaaaaaaaaaafaaaaaaaaaaa";
    do {
       $len_aes=openssl_cipher_iv_length('aes-256-cbc');
       $iv = openssl_random_pseudo_bytes($len_aes);
@@ -19,7 +19,7 @@ function findPus($caracter) {
 
 function decrypt_test($data)
 {
-   $key="sdfsdfsdfsdfsdfsd";
+   $key="saaaaaaaaaaaafaaaaaaaaaaa";
    list($encrypted_data, $iv) = explode('::', base64_decode($data), 2);
    return openssl_decrypt($encrypted_data, 'aes-256-cbc', $key, 0, $iv);
 }
